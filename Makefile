@@ -10,6 +10,7 @@ include $(TOPDIR)/rules.mk
 PKG_NAME:=musl-libc
 PKG_VERSION:=1.2.4
 PKG_RELEASE:=1
+PKG_BUILD_FLAGS:=no-lto
 
 PKG_SOURCE:=musl-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://musl.libc.org/releases/
